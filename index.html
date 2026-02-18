@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosso Mapa</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CORAÇÕES -->
+<div class="hearts" id="hearts"></div>
+
+<!-- HOME -->
+<section class="home" id="home">
+  <h1>Para o amor da minha vida 🤍</h1>
+  <p> </p>
+
+  <div class="gallery">
+    <img src="https://imgur.com/gallery/namorada-5ceTb3e#iJ4Zj23">
+    <img src="https://imgur.com/gallery/namorada-5ceTb3e#cq2lxzX">
+    <img src="https://imgur.com/gallery/namorada-5ceTb3e#Eopzm5w">
+  </div>
+
+  <button class="btn" onclick="mostrarMapa()">Presentes para você!</button>
+</section>
+
+<!-- MAPA -->
+<section class="map" id="map">
+  <h1>Espero que goste:</h1>
+
+  <div class="map-structure">
+    <div class="row-top">
+      <div class="node" onclick="abrirMemoria('Primeiro Encontro','O nosso primeiro encontro foi algo magico...')">Primeiro Encontro</div>
+
+      <div class="node" onclick="abrirMemoria('Primeiras Conversas','Desde o inicio eu tinha muita certeza que seria você...')">Primeiras Conversas</div>
+
+      <div class="node" onclick="abrirMemoria('Primeiro Beijo','Preciso dizer algo?, marcante desde o inicio...')">Primeiro Beijo</div>
+    </div>
+
+    <div class="row-bottom">
+      <div class="node" onclick="abrirMemoria('Hoje','Sei que não estamos bem...')">Hoje</div>
+
+      <div class="node" onclick="abrirMemoria('Nosso Futuro','Estamos escrevendo isso todos os dias...')">Nosso Futuro</div>
+    </div>
+  </div>
+
+  <button class="btn back-btn" onclick="voltarHome()">Voltar</button>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <h2 id="modalTitulo"></h2>
+    <img id="modalImagem">
+    <p id="modalTexto"></p>
+    <button class="btn" onclick="fecharModal()">Fechar</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
