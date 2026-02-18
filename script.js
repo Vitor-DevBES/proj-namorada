@@ -25,10 +25,30 @@ function voltarHome(){
   criarCoracoes();
 }
 
-function abrirMemoria(titulo,texto){
-  document.getElementById("modalTitulo").innerText=titulo;
-  document.getElementById("modalTexto").innerText=texto;
-  document.getElementById("modal").style.display="flex";
+function abrirMemoria(titulo, texto, imagem) {
+
+  const modal = document.getElementById("modal");
+  const modalTitulo = document.getElementById("modalTitulo");
+  const modalTexto = document.getElementById("modalTexto");
+  const modalImagem = document.getElementById("modalImagem");
+  const btnLer = document.getElementById("btnLer");
+
+  modal.style.display = "flex";
+
+  modalTitulo.innerText = titulo;
+  modalTexto.innerText = texto;
+  modalImagem.src = imagem;
+
+  // Estado inicial
+  modalImagem.style.display = "block";
+  modalTexto.style.display = "none";
+  btnLer.style.display = "inline-block";
+
+  btnLer.onclick = function () {
+    modalImagem.style.display = "none";
+    modalTexto.style.display = "block";
+    btnLer.style.display = "none";
+  };
 }
 
 function fecharModal(){
